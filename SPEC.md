@@ -14,9 +14,19 @@ Started 15 Dec 2026. Nothing built yet. **Write back to `rebels/ROADMAP.md`** (s
 - **Motor fader:** sends its value like the Grid/APC faders (rotate left/right plus a surface variable), and the motor follows a value set by expression (e.g. a desk level). Touching the cap holds the motor so it doesn't fight the hand.
 - **Fader range:** configurable min/max on the surface settings page, default 0-127 (matches existing fader presets). MC sends 14-bit internally.
 - **Fader touch:** motor hold only, not its own Companion button.
+- **Level meter** (SIG to CLIP strip): driven by a surface setting that takes a variable or expression, e.g. a desk or OBS level (16 Dec). Scaling to the meter's LEDs to be worked out on the unit.
 - **Footswitch:** its own Companion button.
 - **Every button, the jog wheel and the encoder** are Companion controls laid out like the panel; follows pages like a Stream Deck. Jog wheel and encoder: rotate left/right.
 - Rebel standards apply: crew notice on the surface integration, help and settings pages; tooltips on every setting; expressions/variables wherever the surface API allows; help with trigger screenshots; house voice only in help and info boxes.
+
+## The unit (from Nige's photo, 16 Dec)
+
+- Shows **MC** on the Assignment display, so it's already in Mackie Control mode.
+- **34 buttons** (matches Behringer's count): BPM/TIME, MASTER; Channel SELECT, MUTE, SOLO, REC; F1-F6; Transport MARKER, NUDGE, CYCLE, DROP, REPLACE, CLICK, SOLO; REW, FF, STOP, PLAY, REC; Fader Bank left/right; Channel left/right; navigation up/down/left/right and centre (zoom); SCRUB.
+- **Rotary encoder** top left, with the **scribble strip LCD** under it (blue backlit).
+- **7-segment display:** 2-digit Assignment plus a 10-digit timecode readout (SOLO / HOURS / MINUTES / SECONDS / FRAMES, or BARS / BEATS / SUB DIVISION / TICKS). Looks like the standard MC layout.
+- **Level meter** LED strip beside the fader (SIG to CLIP).
+- Jog wheel with a lit blue ring.
 
 ## Not sure (flagged, to check on the borrowed unit)
 
